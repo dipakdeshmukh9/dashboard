@@ -1,0 +1,17 @@
+{
+  "assignments": [
+    { "id": 1, "title": "Maths Worksheet 1", "subject": "Maths", "due": "2025-11-10", "status": "Completed" },
+    { "id": 2, "title": "Science Lab Report", "subject": "Science", "due": "2025-11-12", "status": "Pending" },
+    { "id": 3, "title": "English Grammar Sheet", "subject": "English", "due": "2025-11-15", "status": "Completed" }
+  ],
+  "attendance": [
+    { "month": "January", "present": 20, "total": 25 },
+    { "month": "February", "present": 22, "total": 28 },
+    { "month": "March", "present": 24, "total": 26 }
+  ],
+  "marks": [
+    { "subject": "Maths", "marks": 88 },
+    { "subject": "Science", "marks": 75 },
+    { "subject": "English", "marks": 92 }
+  ]
+}
